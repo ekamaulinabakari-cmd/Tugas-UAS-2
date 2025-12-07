@@ -1,0 +1,129 @@
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : 06 December 2025 16:51:08
+   Source : C:\SimulasiDrive_D\
+     Dest : C:\SimulasiDrive_C\
+
+    Files : *.pdf
+	    *.docx
+	    
+  Options : /V /L /S /E /DCOPY:DA /COPY:DAT /IS /IT /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	                   0	C:\SimulasiDrive_D\
+	*EXTRA Dir        -1	C:\SimulasiDrive_C\Advanced_Backup\
+	*EXTRA Dir        -1	C:\SimulasiDrive_C\DataRecovery_20251206_1636\
+	                   0	C:\SimulasiDrive_D\Folder_1\
+	                   2	C:\SimulasiDrive_D\Folder_1\SubFolder_A\
+	    Same      		      25	dokumen_1_A.pdf
+	    Same      		     100	laporan_1_A.docx
+	                   2	C:\SimulasiDrive_D\Folder_1\SubFolder_B\
+	    Same      		      25	dokumen_1_B.pdf
+	    Same      		     100	laporan_1_B.docx
+	                   2	C:\SimulasiDrive_D\Folder_1\SubFolder_C\
+	    Same      		      25	dokumen_1_C.pdf
+	    Same      		     100	laporan_1_C.docx
+	                   0	C:\SimulasiDrive_D\Folder_10\
+	                   2	C:\SimulasiDrive_D\Folder_10\SubFolder_A\
+	    Same      		      26	dokumen_10_A.pdf
+	    Same      		     100	laporan_10_A.docx
+	                   2	C:\SimulasiDrive_D\Folder_10\SubFolder_B\
+	    Same      		      26	dokumen_10_B.pdf
+	    Same      		     100	laporan_10_B.docx
+	                   2	C:\SimulasiDrive_D\Folder_10\SubFolder_C\
+	    Same      		      26	dokumen_10_C.pdf
+	    Same      		     100	laporan_10_C.docx
+	                   0	C:\SimulasiDrive_D\Folder_2\
+	                   2	C:\SimulasiDrive_D\Folder_2\SubFolder_A\
+	    Same      		      25	dokumen_2_A.pdf
+	    Same      		     100	laporan_2_A.docx
+	                   2	C:\SimulasiDrive_D\Folder_2\SubFolder_B\
+	    Same      		      25	dokumen_2_B.pdf
+	    Same      		     100	laporan_2_B.docx
+	                   2	C:\SimulasiDrive_D\Folder_2\SubFolder_C\
+	    Same      		      25	dokumen_2_C.pdf
+	    Same      		     100	laporan_2_C.docx
+	                   0	C:\SimulasiDrive_D\Folder_3\
+	                   2	C:\SimulasiDrive_D\Folder_3\SubFolder_A\
+	    Same      		      25	dokumen_3_A.pdf
+	    Same      		     100	laporan_3_A.docx
+	                   2	C:\SimulasiDrive_D\Folder_3\SubFolder_B\
+	    Same      		      25	dokumen_3_B.pdf
+	    Same      		     100	laporan_3_B.docx
+	                   2	C:\SimulasiDrive_D\Folder_3\SubFolder_C\
+	    Same      		      25	dokumen_3_C.pdf
+	    Same      		     100	laporan_3_C.docx
+	                   0	C:\SimulasiDrive_D\Folder_4\
+	                   2	C:\SimulasiDrive_D\Folder_4\SubFolder_A\
+	    Same      		      25	dokumen_4_A.pdf
+	    Same      		     100	laporan_4_A.docx
+	                   2	C:\SimulasiDrive_D\Folder_4\SubFolder_B\
+	    Same      		      25	dokumen_4_B.pdf
+	    Same      		     100	laporan_4_B.docx
+	                   2	C:\SimulasiDrive_D\Folder_4\SubFolder_C\
+	    Same      		      25	dokumen_4_C.pdf
+	    Same      		     100	laporan_4_C.docx
+	                   0	C:\SimulasiDrive_D\Folder_5\
+	                   2	C:\SimulasiDrive_D\Folder_5\SubFolder_A\
+	    Same      		      25	dokumen_5_A.pdf
+	    Same      		     100	laporan_5_A.docx
+	                   2	C:\SimulasiDrive_D\Folder_5\SubFolder_B\
+	    Same      		      25	dokumen_5_B.pdf
+	    Same      		     100	laporan_5_B.docx
+	                   2	C:\SimulasiDrive_D\Folder_5\SubFolder_C\
+	    Same      		      25	dokumen_5_C.pdf
+	    Same      		     100	laporan_5_C.docx
+	                   0	C:\SimulasiDrive_D\Folder_6\
+	                   2	C:\SimulasiDrive_D\Folder_6\SubFolder_A\
+	    Same      		      25	dokumen_6_A.pdf
+	    Same      		     100	laporan_6_A.docx
+	                   2	C:\SimulasiDrive_D\Folder_6\SubFolder_B\
+	    Same      		      25	dokumen_6_B.pdf
+	    Same      		     100	laporan_6_B.docx
+	                   2	C:\SimulasiDrive_D\Folder_6\SubFolder_C\
+	    Same      		      25	dokumen_6_C.pdf
+	    Same      		     100	laporan_6_C.docx
+	                   0	C:\SimulasiDrive_D\Folder_7\
+	                   2	C:\SimulasiDrive_D\Folder_7\SubFolder_A\
+	    Same      		      25	dokumen_7_A.pdf
+	    Same      		     100	laporan_7_A.docx
+	                   2	C:\SimulasiDrive_D\Folder_7\SubFolder_B\
+	    Same      		      25	dokumen_7_B.pdf
+	    Same      		     100	laporan_7_B.docx
+	                   2	C:\SimulasiDrive_D\Folder_7\SubFolder_C\
+	    Same      		      25	dokumen_7_C.pdf
+	    Same      		     100	laporan_7_C.docx
+	                   0	C:\SimulasiDrive_D\Folder_8\
+	                   2	C:\SimulasiDrive_D\Folder_8\SubFolder_A\
+	    Same      		      25	dokumen_8_A.pdf
+	    Same      		     100	laporan_8_A.docx
+	                   2	C:\SimulasiDrive_D\Folder_8\SubFolder_B\
+	    Same      		      25	dokumen_8_B.pdf
+	    Same      		     100	laporan_8_B.docx
+	                   2	C:\SimulasiDrive_D\Folder_8\SubFolder_C\
+	    Same      		      25	dokumen_8_C.pdf
+	    Same      		     100	laporan_8_C.docx
+	                   0	C:\SimulasiDrive_D\Folder_9\
+	                   2	C:\SimulasiDrive_D\Folder_9\SubFolder_A\
+	    Same      		      25	dokumen_9_A.pdf
+	    Same      		     100	laporan_9_A.docx
+	                   2	C:\SimulasiDrive_D\Folder_9\SubFolder_B\
+	    Same      		      25	dokumen_9_B.pdf
+	    Same      		     100	laporan_9_B.docx
+	                   2	C:\SimulasiDrive_D\Folder_9\SubFolder_C\
+	    Same      		      25	dokumen_9_C.pdf
+	    Same      		     100	laporan_9_C.docx
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :        41         0        41         0         0         2
+   Files :        60        60         0         0         0         0
+   Bytes :     3.6 k     3.6 k         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : 06 December 2025 16:51:08
+
